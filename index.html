@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Weather Dashboard</h1>
+  <form id="search">
+    <input id="q" placeholder="Search for a city..." required aria-label="City">
+    <button>Search</button>
+    <button type="button" id="locate" title="Use my location">📍</button>
+    <button type="button" id="unit" aria-label="Toggle units">°C</button>
+  </form>
+  <div id="recent" class="chips"></div>
+  <p id="status" role="status"></p>
+  <section id="current" hidden></section>
+  <section id="forecast" class="forecast"></section>
+  <footer>Data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
